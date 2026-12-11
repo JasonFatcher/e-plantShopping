@@ -250,3 +250,8 @@ body {
         text-align: center; /* Align text to the center */
       }
   }
+.product-button.added-to-cart,
+.product-button:disabled {
+    background-color: grey; /* Grey when product is added */
+    cursor: not-allowed;
+}
