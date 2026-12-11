@@ -27,7 +27,7 @@ const CartItem = ({ onContinueShopping }) => {
   };
 
   const handleCheckoutShopping = (e) => {
-    alert('Functionality to be added for future reference');
+    alert('Coming Soon! Checkout functionality will be added in a future update.');
   };
 
   const handleIncrement = (item) => {

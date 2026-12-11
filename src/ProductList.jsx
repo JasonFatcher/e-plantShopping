@@ -56,10 +56,10 @@ function ProductList({ onHomeClick }) {
                     cost: "$17"
                 },
                 {
-                    name: "Aloe Vera",
-                    image: "https://cdn.pixabay.com/photo/2018/04/02/07/42/leaf-3283175_1280.jpg",
-                    description: "Purifies the air and has healing properties for skin.",
-                    cost: "$14"
+                    name: "English Ivy",
+                    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hedera_helix_Leaves_3008px.jpg/960px-Hedera_helix_Leaves_3008px.jpg",
+                    description: "Reduces airborne mold and filters benzene and formaldehyde.",
+                    cost: "$16"
                 }
             ]
         },
@@ -91,10 +91,10 @@ function ProductList({ onHomeClick }) {
                     cost: "$12"
                 },
                 {
-                    name: "Lemon Balm",
-                    image: "https://cdn.pixabay.com/photo/2019/09/16/07/41/balm-4480134_1280.jpg",
-                    description: "Citrusy scent, relieves stress and promotes sleep.",
-                    cost: "$14"
+                    name: "Gardenia",
+                    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gardenia_jasminoides_flower.jpg/960px-Gardenia_jasminoides_flower.jpg",
+                    description: "Creamy white blooms with a rich, sweet fragrance.",
+                    cost: "$24"
                 },
                 {
                     name: "Hyacinth",
@@ -108,7 +108,7 @@ function ProductList({ onHomeClick }) {
             category: "Insect Repellent Plants",
             plants: [
                 {
-                    name: "oregano",
+                    name: "Oregano",
                     image: "https://cdn.pixabay.com/photo/2015/05/30/21/20/oregano-790702_1280.jpg",
                     description: "The oregano plants contains compounds that can deter certain insects.",
                     cost: "$10"
@@ -132,10 +132,10 @@ function ProductList({ onHomeClick }) {
                     cost: "$9"
                 },
                 {
-                    name: "Lavender",
-                    image: "https://images.unsplash.com/photo-1611909023032-2d6b3134ecba?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-                    description: "Calming scent, used in aromatherapy.",
-                    cost: "$20"
+                    name: "Citronella",
+                    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Citronella_%28Cymbopogon_nardus%29_1.jpg/960px-Citronella_%28Cymbopogon_nardus%29_1.jpg",
+                    description: "Lemony scented grass that keeps mosquitoes away.",
+                    cost: "$12"
                 },
                 {
                     name: "Catnip",
@@ -202,10 +202,10 @@ function ProductList({ onHomeClick }) {
                     cost: "$10"
                 },
                 {
-                    name: "Snake Plant",
-                    image: "https://cdn.pixabay.com/photo/2021/01/22/06/04/snake-plant-5939187_1280.jpg",
-                    description: "Needs infrequent watering and is resilient to most pests.",
-                    cost: "$15"
+                    name: "Philodendron",
+                    image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Philodendron_hederaceum_kz01.jpg/960px-Philodendron_hederaceum_kz01.jpg",
+                    description: "Fast-growing trailing plant that tolerates low light and missed waterings.",
+                    cost: "$16"
                 },
                 {
                     name: "Cast Iron Plant",
@@ -294,6 +294,7 @@ function ProductList({ onHomeClick }) {
 
                 </div>
                 <div style={styleObjUl}>
+                    <div> <a href="/" onClick={(e) => handleHomeClick(e)} style={styleA}>Home</a></div>
                     <div> <a href="#" onClick={(e) => handlePlantsClick(e)} style={styleA}>Plants</a></div>
                     <div> <a href="#" onClick={(e) => handleCartClick(e)} style={styleA}><h1 className='cart'><span className='cart_quantity_count'>{calculateTotalQuantity()}</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" id="IconChangeColor" height="68" width="68"><rect width="156" height="156" fill="none"></rect><circle cx="80" cy="216" r="12"></circle><circle cx="184" cy="216" r="12"></circle><path d="M42.3,72H221.7l-26.4,92.4A15.9,15.9,0,0,1,179.9,176H84.1a15.9,15.9,0,0,1-15.4-11.6L32.5,37.8A8,8,0,0,0,24.8,32H8" fill="none" stroke="#faf9f9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" id="mainIconPathAttribute"></path></svg></h1></a></div>
                 </div>
